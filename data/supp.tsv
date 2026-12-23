@@ -1,0 +1,813 @@
++6AY1R	您已受邀在 Documenso 上加入 <0>{organisationName}</0>。
++6YAwo	已選取
++BDVXd	設定外部兩步驟驗證碼
++BIASk	除外
++Cls+C	無繼承的方案
++I+Y3t	由管理員或規則加在使用者或組織上的所有標籤。
++IhM49	只記錄符合結果，不執行其他動作。
++b7T3G	已更新
++eIckX	設定模式
++lt2+Z	無法更新端點，請稍後再試。
++qR4Ga	最大請求數
++w/6rq	品牌強調色
+/+5Ith	群組 ID 相同的欄位會視為同一個欄位，會一起插入並共用驗證規則。
+/AtKcU	5 秒內沒有回應，或連線失敗。
+/EYajH	隱藏欄位
+/JWxZR	開頭為
+/Jpr6D	要求外部兩步驟驗證
+/N2FEy	停用該使用者的帳號，在管理員重新啟用之前無法登入。
+/Qpb88	歡迎使用 {0}
+/TGpqw	管理員已將您從文件「{documentName}」中移除，通常是應文件寄件者的要求。
+/YpUMD	填滿色彩
+/b7tcH	無法寄出電子郵件，請再試一次或聯絡支援團隊。
+/cy2iW	文件已簽署
+/hweCS	無法連線到 Documenso 內嵌功能，請關閉此視窗後再試一次。
+/nLvVj	沒有符合搜尋條件的成員
+/u+i+M	關於上傳檔案的命名
+0+ST6G	移除收件者時發生未知錯誤。
+08WjfZ	團隊更新已被封鎖
+0HtIXu	您可以關閉此視窗。
+0b5y90	已註冊的簽署人
+0hkeCP	找不到規則
+0nj8mF	簽署順序
+0ufa8+	有些欄位互相重疊，可能會讓簽署流程變得複雜，或導致欄位無法正常運作。
+1/cMWF	收件者已為此文件索取外部兩步驟驗證權杖
+1A1Wqg	登入未完成，請關閉此視窗後再試一次。
+1CalO6	樣式
+1Dd/Dt	密碼重設成功！
+1G5pJV	自訂範圍…
+1Oe7bJ	直接連結範本無效
+1SCKD2	新增內容
+1TNIig	開啟
+1YV5aa	選取欄位
+1ZF9KQ	時間
+1airSP	隸屬於此組織的團隊。
+1kpd+/	從 app.documenso.com 寄出
+1r2u9t	個人資料更新已被封鎖
+1rSfIV	此使用者的標籤，僅管理員可見。
+1zBBaU	您的簽署連結已過期，請聯絡寄件者重新索取。
+1ziAKn	顯示 {visibleCount} / {totalCount} 個團隊
+24CGMe	請使用擁有該權杖的團隊所發出的 API 權杖來建立預先簽署權杖。
+29xYUz	您的其中一項簽署請求已被檢舉。為了保護簽署人的安全，我們已暫時停用您的帳號。
+2EZZ4N	依說明、使用者或組織搜尋
+2G0SbC	停用組織電子郵件
+2GT3Hf	全域
+2KOXNS	{user} 以管理員身分移除了一位收件者
+2KyVmL	收件者未能通過此文件的外部兩步驟驗證權杖驗證
+2LLHWM	目前無法更新您的提醒偏好設定，請稍後再試
+2LMsOq	最近 12 個月
+2NSxhv	顯示最近 12 個月
+2Od+D4	無需進一步操作
+2TGHGd	連結已寄出
+2TaPyQ	正在上傳圖片
+2Vu8Nt	搜尋語言…
+2X4hkM	移除收件者失敗
+2hAxSs	您這邊不需要採取任何動作。若您認為這是誤會，請聯絡您的管理員。
+2iP6Ib	標記帳號待審查
+2j0PcN	您以管理員身分移除了一位收件者
+2kS66Y	簽署連結已過期
+2pu7d2	符合後停止
+2sxEvX	範本使用情形
+2vKUHD	包含內容
+3/JBHf	建立並管理 API 權杖。更多資訊請參閱我們的<0>說明文件</0>。
+3/Z0Hh	端點已更新
+30KLDI	矩形
+36zk8a	有 {0} 個欄位已離開其群組，無法單獨滿足驗證規則，因此已移除這些欄位的規則。
+3Ib6FN	下移
+3JBdXM	在建立組織或變更組織名稱之前執行。
+3Siwmw	更多選項
+3hJypY	洞察分析
+3y+nOG	此規則已停用，因此完全不會被評估。
+4+qs5+	ID 無效
+4B+aFS	最近 7 天沒有活動。
+4EZrJN	規則
+4GjLSe	至少新增一個條件
+4HXezG	Stripe
+4KD4Xs	隱藏內容
+4Y9aig	更新於 {0}
+4aQTKf	您已驗證 <0>{teamName}</0> 的電子郵件地址。
+4by6jT	此文件需要合格電子簽章。請使用您的簽署供應商登入以繼續。
+4n19eI	您的帳號尚未設定密碼。請新增密碼，以便使用電子郵件登入及簽署需要密碼的文件。我們會寄一封附有連結的電子郵件給您。
+4pUcvQ	若您認為這是誤會，請寄信至 <0>{supportEmail}</0> 聯絡我們。
+4uwoQ7	搜尋文件、使用者、組織…
+5BFBmJ	您的瀏覽器需要取得權限，才能讓您在此內嵌畫面中保持登入。請按「繼續」，並在 Safari 詢問時允許存取。
+5IxEHs	您這邊不需要採取任何動作。若您認為這是誤會，請聯絡文件寄件者。
+5LEYnJ	沒有已拒絕簽署的文件。收件者拒絕簽署的文件會顯示在這裡。
+5Ml5Nr	粗細
+5P861r	使用範本名稱
+5RmmV2	未設定密碼
+5VmCuo	新增此標籤的規則在下次符合條件時可再次新增。
+5YQ+ks	為空
+5bedez	寄件者提供的驗證碼
+5bi1la	實線
+5cJXlQ	證書
+5ee3br	例如：應寄件者要求移除
+5h3QSB	文件包內容圖片數量
+5n8FKh	法律聲明
+5ywtDz	移除圖片
+63kNqi	請聯絡您的組織擁有者以升級方案。
+64n3OQ	方便您日後辨識此權杖的名稱。
+6InWSj	請嘗試較長的範圍。
+6L/ct9	您的 Documenso 帳號已被停用
+6L2tOs	檔案大小必須小於 {BRANDING_LOGO_MAX_SIZE_MB}MB
+6MxxvO	上傳圖片
+6QITdH	請立即複製以便驗證請求，之後將無法再次查看。
+6ReCut	此規則最近符合的事件，包含監控模式的評估。
+6TV7Dv	選取字型家族
+6WPoVg	正在重新導向至您的登入供應商…
+6h4FtA	文件已完成
+6j9l7M	您將被重新導向以登入，完成後會回到這裡。
+6wQ+KD	檢視組織分析
+77MEPq	沒有已過期的文件
+7CsuSg	有內容已更新
+7ITn/x	此文件包的內容項目過多，請移除部分項目，或聯絡支援團隊以取得更多額度。
+7RtAFd	<0>EmbedUpdateEnvelope</0> 需要文件包 ID，例如 envelope_abc123。
+7S20aj	不需要值
+7TJuIn	測試請求已接受
+7U1D1O	此規則已儲存，但不會被評估。
+7V29OH	供您自己系統使用的識別碼，Documenso 不會使用。
+7WbqaQ	切換規則
+7aHRdp	升級方案
+7ecvH0	{user} 移除了一項內容
+7kInOT	正在重新導向至 {0}…
+7l15X4	失敗
+7y6WLx	此文件已完成，因此無法再變更內容。
+8EUSK2	支援任何 OIDC 供應商——Okta、Entra ID、Google 等
+8LAs/Z	透過您自己的管道（例如簡訊）將兩步驟驗證碼傳送給收件者。
+8ND8Ge	選取區段
+8ULgNf	若您最近收到關於使用額度的電子郵件，此變更就是因應該通知所做的。
+8ixQpY	建立規則
+8pzuIg	規則已刪除
+9+vGLh	自訂 CSS
+94Ys4B	組織更新已被封鎖
+9ELLX/	無法重新排序規則，請再試一次。
+9Ff6qI	無動作
+9VmZOJ	團隊活動
+9aRarV	顯示內容
+9jeBxr	最近符合
+9zwv5m	目前無法驗證此電子郵件，請稍後再試。
+A6DBY2	此組織的團隊、使用者與文件的簽署活動
+ADCve+	新增條件
+AOnaU7	已略過
+AWOSPo	放大
+AXjA78	欄位
+AaDUlx	搜尋成員
+AcnTuz	電子郵件已被使用
+Alp2ti	聯絡業務
+B0De5p	CSV 沒有任何資料列，請至少新增一列收件者資料。
+B3WjAj	每個文件包允許的最大內容數量。0 = 不限制
+B60KTi	從您的網域寄出
+B8AaMI	此欄位為必填
+BFfLi7	證書偏好設定已更新
+BNWPse	<0>所有人</0> - 您和所有團隊成員都可檢視。
+BTjkFu	文件擁有者和指派的收件者永遠有存取權限。
+BX+qnV	有一個或多個圖片內容沒有圖片，請為每個內容上傳圖片，或將其移除。
+Be06YZ	文件已無法使用
+Binb42	對這些組織略過此規則
+Borlp6	搜尋主題…
+Br4TJ7	您的標誌會顯示在簽署頁面和電子郵件上
+CEo1qJ	無法設定端點，請稍後再試。
+CHx1M8	在測試環境中，請將 <0>host</0> 屬性設為 https://stg-app.documenso.com。
+CKjlwn	每個速率限制使用獨立的時間窗
+CLDdsj	缺少圖片
+CLR9Z9	無法寄出此文件。若您認為這是誤會，請聯絡支援團隊。
+CPwo1n	此文件已簽署，未再採取其他動作。
+CW60hl	解鎖組織 SSO 入口網站
+Cq3qHi	驗證嘗試次數過多，請等待 15 分鐘後再試。
+CtgqUO	讓您寄出的每份文件都帶有自己的品牌。品牌設定適用於 Teams 方案以上。
+D1oire	有 {0} 個群組已不再滿足其驗證規則，因此已從其欄位移除這些規則。
+D6nVvu	公司資料
+DB8zMK	套用
+DBL0AT	設定
+DBYOGW	放開以加入群組
+DBkoOT	已移除欄位驗證
+DN0nFS	登入時發生問題，請再試一次。
+DPfwMq	完成
+DRZ48c	建立 API 權杖
+Dk6gpp	無法完成搜尋，請再試一次。
+DqjffL	請在彈出視窗中完成與您的簽署供應商的登入
+Dr5VVP	若您不確定此請求，請勿繼續。
+DsoMQ4	您目前以 <0>{signedInAs}</0> 登入。在下方登入將會切換帳號。
+E+aTiS	您的證書偏好設定已更新
+E4mitS	取消群組
+E66RAC	規則事件
+EOpiOP	請使用含單位的時間長度，例如 5m、1h 或 24h
+EQxcPw	任一符合正規表示式
+ESgFIs	CSV 超過檔案大小上限。
+EV9Byq	帳號在登入時會自動加入您的組織
+EYBccF	結尾為
+EYgfl4	請簽署：Example.pdf
+Ebi6/q	無法使用密碼驗證
+EjMSDb	規則已更新
+EmV9ZC	本期已寄出
+F3bW6y	平台
+F61UVw	依使用者名稱或電子郵件搜尋
+F6eIPl	從您自己的網域寄送文件。電子郵件網域適用於 Enterprise 方案。
+F7cy8b	平面
+F7fvWs	編輯規則的觸發條件、條件與動作
+FEr96N	主題
+FGG2pu	此文件已被拒絕簽署，因此無法再變更內容。
+FSg4zC	內嵌編輯器
+FXa13o	在限制內
+FjkaiT	縮小
+FmGCVq	登入 Documenso 以繼續
+FtYlSl	圖片必須小於 5MB。
+Ftr7rd	<0>{teamName}</0> 想使用 <1>{email}</1> 作為團隊電子郵件。
+FvRvrh	必須填寫文件名稱
+FvZRkI	無法傳送測試請求，請稍後再試。
+Fve1+P	您可以在這裡編輯團隊的詳細資料。
+Fx35uT	已刪除的使用者或規則
+G7lO0i	他們將可檢視與此電子郵件相關的文件。
+GKtwU0	連結無法使用
+GNXk/l	文件尚未就緒
+GZa694	符合次數（7 天）
+GfWfLd	預設時區
+GgTkiO	無法上傳圖片
+GqD+mS	接收副本
+Gz3v47	配額留空表示不限制，0 表示封鎖該資源。速率限制的時間窗可輸入 5m、1h 或 24h 這類值。
+H+GoyA	沒有簽署連結已過期的文件。您可以重新發送文件以更新到期時間。
+H+KvOd	依角色篩選
+H1Pxf3	此文件已被寄件者取消，無法再簽署。若您認為這是誤會，請聯絡寄件者。
+H1t5z1	此文件已經完成，無法再新增簽名。
+H2Sfhg	觸發條件
+H6L0ra	無法載入圖片，請再試一次。
+HGA26c	您可以在這裡設定組織的證書與稽核日誌偏好設定。團隊預設會繼承這些設定。
+HLKS5s	需要外部兩步驟驗證碼的收件者將無法簽署，您也無法寄出需要驗證碼的文件。新端點會產生新的簽署密鑰。
+HNlEFZ	刪除
+HSh8u/	資料夾
+HZFm5R	與
+Hyjus7	文件擁有者可在稽核日誌中看到。
+I+Zsv1	正在下載 {progress} / {0}…
+I/RLSM	由 {creatorEmail} 新增
+ICsA6P	您有尚未儲存的變更
+IEGgYI	前往您的簽署供應商
+INR1Ag	每月配額
+IOR6WC	請輸入文件名稱
+IQmx0w	寄送設定連結
+ITVPyw	依文件標題、recipient:123、team:123 或 user:123 搜尋
+IVvGzH	無法寄出文件，因為有一個或多個圖片內容沒有圖片。請編輯範本並為每個內容上傳圖片，或將其移除。
+IYmQ5i	此執行個體的使用者、文件與簽署活動
+IadsnE	該欄位已離開群組「{0}」，無法單獨滿足其驗證規則，因此已移除該欄位的規則。
+IagCbF	網址
+IfeyO0	已下載的文件
+Ijsgym	刪除權杖
+IoBmGn	請僅在您認識且預期會收到此寄件者文件時才簽署。<0>檢舉寄件者</0>
+ItMGda	日期範圍
+IyBivX	搜尋成員…
+J/0oa9	使用者變更自己的名稱
+JC+7HA	自訂文件名稱
+JGe/MH	編輯端點
+JKtRFe	則
+JW5Ork	品牌色彩，包含背景、前景、主色與邊框色
+JY6Kgj	{0} 方案
+JYfJtS	以電子郵件通知組織擁有者其額度已更新。若沒有任何額度變更，則不會寄出電子郵件。
+JZPmJ9	有一位收件者已從您的文件中移除
+JgqH0U	停用期間，您將無法登入或寄出文件。
+JnWtx5	編輯於 {editedAt}
+Jpogag	預先簽署權杖無效
+JvVKq+	您的端點回應了 {responseCode}。
+JyDbXS	最近 30 天沒有活動。
+K+AYNB	隱藏欄位
+K3VhFr	符合這些條件時
+KMscHG	按一下上傳，或拖放檔案
+KZIGU8	最近 12 個月沒有活動。
+KiJn9B	備註
+KixbFL	404 找不到規則
+KqTslt	沒有團隊
+KtADxr	已執行
+Kv+yo9	包含內容
+L7vHT4	此簽署請求缺少詳細資料，請關閉此視窗後再試一次。
+LBcrJf	沒有已拒絕簽署的文件
+LEoFpQ	群組 ID（選填）
+LHus5C	權杖不存在、已過期，或其範圍屬於其他文件、範本或文件包。
+LIabKo	為否
+LPex/L	預設收件者
+LaUYcZ	無法載入標籤，請重新整理頁面後再試。
+Lc1iMY	小於或等於
+LcET2C	隱私權政策
+Lmja5A	第一個子項
+LuPgfG	圓角半徑
+M+nj8f	狀態分布
+M1JVmj	解鎖品牌偏好設定
+M5mfAe	新增標籤
+M6m1Kf	此執行個體已停用密碼登入，請聯絡支援團隊。
+MBOY4U	驗證電子郵件
+MF0Sjn	外部 ID（選填）
+MZpz5u	請傳入預先簽署權杖，而不是 API 權杖。
+MapzEo	文字色彩
+Mj8nzz	手寫
+MkmIDB	任一在清單中
+MmACo1	您即將從此使用者移除下列標籤。
+MowXsJ	搜尋並管理所有文件
+MxKeRI	每個團隊獨立設定品牌
+MzZXB3	文件名稱將使用最近上傳的檔案名稱（不含副檔名）。
+N+EsYB	您的提醒偏好設定已更新
+N3l0tE	已達上限
+NCul2m	正在載入分析資料
+NFGg7P	請在彈出視窗中完成登入
+NIC9IF	寄件者帳號已停用
+NLbR/B	此文件已被收件者拒絕簽署，無法再簽署。
+NUSsLY	此執行個體已停用密碼登入。
+NVSyik	依<0>名稱（A-Z）</0>排序
+NZvHGD	您的瀏覽器封鎖了登入視窗，請允許此網站的彈出視窗後再試一次。
+Nc8D27	移除標籤
+Nfk9jE	CSV 含有無效的收件者電子郵件，請修正下列資料列：
+NiZZRh	跳至
+Nn3Bas	無法上傳圖片，請再試一次。
+NpGoPw	{user} 已為此文件索取外部兩步驟驗證權杖
+NsYAid	虛線
+Nu4oKW	說明
+NxahIk	新增者
+NzluOx	（選填）
+O+1uwP	上傳自訂文件以使用其檔案名稱。
+O243Lq	搜尋團隊…
+O7fmZm	缺少簽名欄位
+O9w5r3	選擇開始日期
+OAmFVx	使用電子郵件或通行金鑰登入
+ODQpE5	您要找的規則可能已被移除、改名，或從未存在。
+OEMpQ3	群組欄位
+OJnzAi	名稱（A-Z）
+OJx3wK	無法使用
+OMi5Hn	第 {0} 列：<0>{1}</0> 必須是有效的電子郵件或留空
+ONchxy	總計
+OXzDB0	群組「{0}」已不再滿足其驗證規則，因此已從其欄位移除該規則。
+OYHzN1	標籤
+OZtEcz	API
+OdPOhy	Discord
+OoIo7F	規則每次符合事件的紀錄，包含未採取任何動作的監控模式評估。
+Ou4xnG	文件已完成
+P4QvLw	您已拒絕 <0>{organisationName}</0> 邀請您加入其組織的邀請。
+P6F38F	訂閱
+P73KsY	此規則的條件過多
+PDVETu	其中
+PT15gQ	若權杖有設定範圍，必須與您正在編輯的 ID 相符。
+PVGBm5	文件包內容數量
+Pa4Z9H	請僅在您認識且預期會收到此寄件者文件時才簽署。
+Pdq4/9	上傳新圖片
+Phvr0A	請立即複製您的權杖。基於安全考量，之後將無法再次查看。
+Pjef3r	若是您本人操作，則不需要採取任何動作；若不是，請立即重設密碼並<0>聯絡我們</0>。
+Po3njA	您已經是 <0>{0}</0> 的成員。
+Puv7+X	帳號設定
+Q7J6W/	重設品牌偏好設定
+QDUCxJ	選擇「是」會在簽署邀請中同時顯示寄件者個人名稱與團隊名稱；選擇「否」則只顯示團隊名稱。
+QJ00ui	醒目提示設定
+QMf2lu	您的瀏覽器封鎖了在此內嵌畫面中保持登入所需的 Cookie，請改在新分頁中開啟此文件。
+QQbrGP	找不到「{trimmedSearch}」的結果
+QWIjD2	下載文件時發生錯誤。
+QY/8GG	管理員已將 {recipientName} 從文件「{documentName}」中移除。
+QaUm0S	正在開始登入…
+Qdhbu7	簽署此欄位需要密碼，但您的帳號尚未設定密碼。我們可以寄一封附有設定連結的電子郵件給您。完成後請重新登入，並回到此文件繼續。
+Qe4mcm	您已為此文件索取外部兩步驟驗證權杖
+QhUx3R	為該文件所屬組織開啟「停用電子郵件」旗標，使其不再寄出任何簽署或通知電子郵件。
+QrmEq8	無襯線
+Qwq2qB	「{0}」目前設為 {1}。
+QyioBP	上移
+RI0vpY	未設定
+RXMsml	選取組織
+Rb0Zfp	此文件包的圖片內容項目過多，請移除部分項目，或聯絡支援團隊以取得更多額度。
+RelIQp	使用上傳的檔案名稱
+RfUlG0	組織已更新。沒有任何額度變更，因此未寄出通知
+Rfy2vs	沒有符合搜尋條件的文件
+RnwKB1	已寄出電子郵件
+RrLmIw	選擇圖片
+S+fQ9k	編輯標籤
+S/aaxm	網址必須使用 HTTPS。
+S3yZPq	群組 {stepLabel}
+SEzC6I	有內容已新增
+SJmgPT	{user} 未能通過此文件的外部兩步驟驗證權杖驗證
+SNf81k	為此組織新增標籤。
+SQhJNq	依模式篩選
+SSnZaB	透過登入嵌入在其他網站上的 Documenso 所建立的工作階段。
+SVyf2o	內容
+SWqRul	預設文件語言
+SZElZw	此期間沒有從範本建立的文件
+SZhGCZ	移除動作
+Sef7wj	這會將所有品牌偏好設定重設為預設值，並立即儲存變更。
+Ssu6ti	文件已過期
+SumPOp	請上傳有效的圖片檔案。
+Sw2LYV	若此權杖已過期，請建立新的權杖。預設效期為 1 小時。
+SwQ6Tn	已標記待審查
+T3Mld1	時間窗
+T3juzf	端點網址
+T6/odZ	提醒偏好設定已更新
+TIT7We	繼續即表示您同意我們的{0}。
+TK7XqE	部分欄位未儲存
+TKIRKt	此變更已被封鎖。若您認為這是誤會，請聯絡支援團隊。
+TRDppN	Webhook
+TWP/UJ	垂直對齊
+TbMZmh	找不到您要編輯的項目。
+Tepvh0	無法讀取此圖片，請使用 PNG、JPEG 或 WebP 檔案。
+TeqrQ4	此內嵌功能不支援文件包。
+TjYbGE	無法解析 CSV，請檢查檔案格式後再試一次。
+TuM2Yu	填滿
+U0sC6H	每日
+U2MGTB	條件之間以下列方式連接
+U2kWd/	隱藏選項標籤
+U3sB7u	{user} 新增了一項內容
+U6dc+i	授權金鑰已複製到剪貼簿
+U9wfLq	在建立團隊或變更團隊名稱之前執行。
+UBpkWM	所有使用者
+UL8A9w	標籤
+UN4C24	從您的網域寄出電子郵件給收件者
+UTvaC0	已移除群組驗證
+UVvwiu	第二個子項
+UiGcGc	等於
+UiynVC	請確認 ID 正確且尚未被刪除。
+UucuGS	帳號已被自動停用
+UwvrGq	沒有成員
+Uz7YSR	複製授權金鑰
+V1+Eds	重設範例事件
+V1YISH	此組織已啟用的功能。
+V3hvHK	包含
+V7sI3y	我們無法寄出您的驗證碼。請再試一次，或聯絡此文件的寄件者。
+VNq3RV	您已接受 <0>{organisationName}</0> 邀請您加入其組織的邀請。
+VQW1Qd	<0>{organisationName}</0> 目前沒有有效的訂閱。請在接受此邀請前，聯絡組織管理員續訂方案。
+VRt19m	取消勾選即可在不包含他們的情況下建立文件。
+Vbcuv4	請輸入其中一組備用碼以繼續。
+VdX0CM	新增填滿
+VlzXk5	運算子不適用於此欄位
+VpliLt	更新標籤的詳細資料。
+VrCCB4	檢視範本
+VyicWo	所選範圍內沒有活動。
+Vzxt9h	通知組織額度變更
+W+Tf9n	我們無法儲存規則，請再試一次。
+W55O/2	無效的正規表示式
+WA7+QV	此期間沒有文件
+WCD6tf	您輸入的兩步驟驗證碼無效，請再試一次。
+WG4uJF	部分搜尋失敗，結果可能不完整。
+WMudU6	將會執行
+WQfWUo	此圖片無效，請上傳有效的圖片檔案。
+WZoVWS	群組中的下一個欄位
+WkbAmY	形狀
+Wou+zg	新增條件群組
+Ws9jTf	為您的成員提供專屬的單一登入入口。SSO 入口適用於企業方案。
+WzwW1i	文件名稱過長
+X+U6/w	字型
+X1lkgm	當此規則符合時，略過同一觸發條件下優先順序較低的規則。
+X3GDb1	會評估條件並執行動作。
+XJOV1Y	活動
+XMx/g0	編輯器版本不符
+XN9Er0	檢視所有結果
+XOJDc9	所有時間
+XYd9RI	使用您的簽署供應商登入
+XaLZ9c	規則不完整
+XdSkpW	文件名稱
+XgOuA7	最近 90 天
+XhflZY	此電子郵件已被用作團隊電子郵件，請聯絡您的團隊以取得協助。
+Xi8pNQ	例如：可疑的名稱變更
+Y0QDBa	搜尋並管理所有使用者
+Y28BkA	數量大於
+YGR4dd	每月使用量
+YN3seJ	下載 {0} 的版本
+YOzD/a	取代圖片
+YPNnuc	{user} 更新了一項內容
+YPpYav	在透過電子郵件、OAuth 或 SSO 註冊建立新帳號後執行。
+YSgYb3	顯示欄位
+Yb6EDh	此群組 ID 已被不同類型或不同收件者的欄位使用
+Ye6I4I	一般設定
+YjGNcj	由已刪除的使用者或規則新增
+YsVBab	在寄出簽署請求、提醒、完成或拒絕電子郵件之前執行。
+Z4DOfu	會評估並記錄條件，但不會執行任何動作。適合用來調整規則。
+ZBJ96M	更新使用者的詳細資料與角色
+ZD5dkI	您沒有管理此組織的權限。請在上方切換到其他組織，或在下方的團隊設定中繼續。
+ZEuGqR	收件者已驗證此文件的外部兩步驟驗證權杖
+ZMYaiO	我們無法刪除端點，請稍後再試。
+ZNSWqu	請輸入兩個數字，較小者在前
+ZVW2oa	您即將從此組織移除下列標籤。
+ZlwDi6	分析
+Zto3ty	您索取的驗證碼次數過多。請輸入最新的驗證碼，或等待 15 分鐘後再試。
+ZvOiFS	我們已寄出連結至 {0}，請點選連結設定您的密碼。
+Zvh18d	我們無法啟動登入流程，請關閉此視窗後再試一次。
+a0a7zi	依<0>名稱（Z-A）</0>排序
+a108rF	管理員標籤
+a61lLs	此期間各團隊寄出的文件
+a7Kkjv	依電子郵件網域限制登入，並選擇預設角色
+a8X8Q9	例如：因為 Y 而變更 X 設定
+aK4uBd	最近 24 小時
+aNksR6	依名稱、ID 或擁有者電子郵件搜尋組織
+aWOmQT	您的帳號沒有密碼，且此執行個體已停用密碼登入。請聯絡文件寄件者改用其他驗證方式。
+aaCeBk	這些動作將依此順序執行。
+aoLy25	不透明度
+b2gUX9	測試此規則
+b7eM9b	僅限已封鎖
+bFvlsV	我們會將每組驗證碼傳送至此網址，供您轉交給收件者。
+bHaD6c	無法從已完成的文件中移除收件者。
+bNIj1w	如有任何問題，請聯絡支援團隊：{SUPPORT_EMAIL}。
+bNxgZO	我們無法寄出測試 Webhook，請再試一次。
+bP0h6O	此文件依指定順序簽署，其他收件者必須先於您簽署。輪到您時，您會收到電子郵件通知。
+bPwFdf	帳號
+bRoMTy	內嵌工作階段
+bVvnsK	搜尋組織…
+bi/deG	可存取此組織的人員。
+bmE0OV	最小值、最大值
+bmRbad	此事件發生時
+brb5IY	無效的欄位群組
+bruUug	快完成了
+bs1AzS	一項規則
+c0jFA0	在文件中新增文字
+c9jL9a	有一位收件者被管理員移除
+cEmoQm	群組 ID
+cGOscn	請先驗證您的電子郵件，然後關閉此視窗再試一次。
+cJ4B6J	為此使用者新增標籤。
+cKMsm9	此操作無法復原。
+cKxRZL	內嵌文件
+cTUByn	最新優先
+cXSmhL	CSV 缺少下列必要欄位，請下載範本 CSV 以取得正確格式。
+ca2AYV	醒目提示色彩
+cdQnFM	重設為預設值
+cyFpA+	前往您的設定
+d3V3KC	您已驗證此文件的外部兩步驟驗證權杖
+d6QqDi	編輯範例事件並查看結果。
+d7sx3S	此圖片大於 {APP_CONTENT_IMAGE_UPLOAD_SIZE_LIMIT} MB。
+dHjjRm	確認後，下列項目將會重設：
+dIPg0L	完成率
+dSEYIm	最近符合
+dVZEwg	此組織沒有標籤。
+dbDjdV	導覽
+dlxD5E	輕鬆設定 DNS，自動產生 DKIM 與 SPF 記錄
+drYSEk	文件已寄出
+duafSY	此文件已無法再簽署。可能已被寄件者移除，或您的簽署權限已被撤銷。請聯絡寄件者取得新的簽署連結。
+dyjV6i	比較各組織的簽署活動
+e/LDBa	自訂品牌已啟用設定
+e6/iTu	沒有符合搜尋的團隊
+e7K2Uf	將使用者帳號標記為待管理員人工審查。
+eC58+P	管理員
+eMEaKC	正在重新導向至您的身分提供者
+eSYz/x	您的端點回應了 {responseCode}，預期為 2xx 狀態碼。
+eTH10Q	搜尋並管理所有電子郵件網域
+eTTCk2	您即將刪除下列規則，其符合紀錄也會一併移除。
+eX5RcA	圖片設定
+efgPGY	移除速率限制
+ek6Kcd	您可以在這裡設定團隊的到期時間與簽署提醒偏好設定。
+esAFfa	此文件的寄件者已寄給您一組 6 位數驗證碼，請在下方輸入以完成文件。
+ewZGcJ	已封鎖建立組織
+f6Hub0	排序
+fEy1tv	由規則 <0>{0}</0> 新增
+fG11bz	{recipientLabel} 已被管理員從文件「{documentName}」中移除，通常是應文件寄件者的要求。
+fITlCp	我們無法刪除規則，請再試一次。
+fJR/Kd	已超過文件包內容上限
+fLWgcW	必須使用 HTTPS，並在 5 秒內回應。
+fR0eFR	資源已封鎖
+fS8R8f	已封鎖寄送
+fXLzyn	請完成規則以查看結果。
+fe/nJm	已超過
+fnQf7i	使用您的簽署供應商登入以繼續
+fyuYiz	用於排除此規則永遠不應套用的組織。留空則套用於所有組織。
+g/FGTc	此動作不適用於此觸發條件
+g52ph3	下載文件
+g6i9zR	將範本中的文字、形狀、圖片與其他內容複製到新文件。
+gIKa8V	我們無法更新規則，請再試一次。
+gQ+fhB	僅管理員可見。
+gYc333	在清單中
+gaj48L	邀請已被接受
+gexrgk	預設日期格式
+gjaQMp	解鎖電子郵件網域
+gjsK0D	已寄出文件
+gkzAEM	使用 {0} 繼續
+gmrdv2	正在為您登入...
+gpBrTu	您的帳號已被停用
+gtEbeW	醒目提示
+gxLzbk	測試 Webhook 已排入佇列
+h+oGcK	偵測到欄位重疊
+h3Rd2q	test@example.com
+h3XSSB	此處無法使用通行金鑰。若此文件內嵌於其他網站，該網站需允許內嵌使用通行金鑰。
+hFthoo	範例
+hG89Ed	圖片
+hMB+/P	我們已更新您組織的使用額度。
+hMUrEF	登入逾時，請再試一次。
+hMXKrt	此組織的標籤，僅管理員可見。
+hRBn58	無法寄出文件，因為部分簽署人沒有簽名欄位。請編輯範本，並為每位簽署人新增簽名欄位。
+hT/uXb	預設簽名設定
+hXUWyd	此值為必填
+hpmFz2	最近 90 天沒有活動。
+hzkmOC	另有 {extraCount} 項
+i9Dvmi	您移除了一項內容
+i9qiyR	到期時間
+iA4MjG	為真
+iASiTr	<0>{organisationName}</0> 已達成員上限。請在接受此邀請前，聯絡組織管理員升級方案。
+iCOVQO	覆寫
+iG9ymY	我們即將傳送至您的端點。請重新整理頁面，在記錄中查看回應。
+iGErns	符合正規表示式
+iR3L/q	此期間建立的文件
+iX9LbC	規則已建立
+ioxL7D	自訂範圍
+ireIzo	{0} 邀請您簽署此文件。
+isRobC	新
+ivnhNq	新增速率限制時間窗
+iwaNXP	依<0>最新優先</0>排序
+iz9X7N	檢查事項
+j0rp+E	端點已刪除
+j0uaMA	監控
+j1g7rL	建立規則，自動回應整個平台的事件。
+j94+JK	文件已寄出，無法再變更內容。
+j9ZOGn	此事件不會觸發任何動作。
+jEw0Mr	請輸入有效的網址
+jHF8mU	移除收件者
+jJ1Qf+	這是以不同版本的編輯器建立的。
+jKgU7G	選擇觸發規則的事件、要檢查的條件，以及要採取的動作
+jKibyt	重設縮放
+jKpNah	停用使用者
+jL3gox	選擇一個值
+jPrtew	已建立文件
+jQldLN	已封鎖提交
+jZlrte	色彩
+jj5Fl6	邊框色彩
+jkTR1f	{user} 已驗證此文件的外部兩步驟驗證權杖
+jle/1V	此收件者已簽署，無法移除。
+joG3zk	我們無法建立規則，請再試一次。
+jt/CA/	請輸入時間窗，例如 5m
+jy6Xh/	您已完成的文件會顯示在這裡
+k+RCzi	<0>僅限管理員</0> - 僅您與團隊管理員可見。
+k0XeZ0	已取消的文件會顯示在這裡
+kPy+rB	外部兩步驟驗證碼
+kZmq7x	請依照上層應用程式中提供的任何指示操作。
+ka33Mh	文件僅部分下載
+kfm/PT	條件符合
+kj3BUK	線條設定
+kjvjv1	未知的登入供應商。
+knehdA	此文件無法提交。若您認為這是誤會，請聯絡寄件者。
+krhUp8	僅記錄
+ku//5b	第二個
+kugQ6s	這會將所有文件偏好設定重設為預設值，並立即儲存變更。
+kyIlE0	有一個或多個必填欄位尚未儲存。請重新整理頁面，填寫所有空白的必填欄位後再試一次。
+l+4nnw	搜尋規則
+l5Dsdc	此期間各成員寄出的文件
+l754eg	必須輸入驗證碼
+lLeqmp	使用通行金鑰登入
+lMKAwl	新增動作
+lS8vkm	刪除 {0}
+lSkM6x	每個文件包允許的圖片內容數量上限，0 表示不限制
+lZw9AX	顯示全部
+lnaseH	組織已更新，並已通知其擁有者
+lwD6+n	此文件尚未寄出簽署。請等待寄件者寄出後再簽署。
+lwaHee	此直接連結範本無法使用，因為有一位或多位簽署人尚未指派簽名欄位。請聯絡寄件者更新範本。
+m/byqV	刪除外部兩步驟驗證端點
+mJn6Bl	最後活動
+mNXjQA	沒有符合項目
+mOa2Hr	已超過文件包圖片內容上限
+mQ0V58	範本無法使用
+mVQION	此期間沒有建立文件
+mXUPFA	您的密碼已變更
+mqdUfZ	等待其他人完成簽署
+n+82c2	電子郵件頁尾的公司資料與網站
+n07aq/	包含寄件者資料
+n6QD94	最舊優先
+nD7l4L	建立群組
+nGLoD8	與前一期間相比
+nOnhAE	我們已寄出連結至 {0}，請點選連結設定密碼，然後重新登入以繼續。
+nWPrRZ	<0>{organisationName}</0> 邀請您加入其組織。
+nc35Ab	收件者已被移除，並已通知文件擁有者。
+nuh/Wq	Webhook 網址
+o/S4BG	邊框色彩
+o16odW	在平台上發生事件時執行檢查。規則由上而下執行，已強制執行且設為符合即停止的規則，會略過其下方的規則。
+o2lv/0	您的組織額度已更新
+o6mDXa	自訂 CSS 不得超過 10,000 個字元
+o7k+ZR	規則名稱
+oA8QnW	全部都在清單中
+oAN4H/	規則
+oWVp8K	正在套用您的簽名...
+oXv4oR	無法簽署文件
+oZyG4C	使用 Google 繼續
+oyWgB2	此編輯器無法開啟此 ID。
+ozE6ZA	儲存空間存取遭拒，因此無法在此內嵌畫面中保持登入。請再試一次。
+ozMeGi	您剛剛在帳號安全性設定中變更了密碼。
+p98xmP	適用於
+pECIKL	搜尋範本...
+pHtSfY	強制執行
+pIcj3i	我們無法寄出電子郵件，請稍後再試。
+pMgLeK	品牌詳細資料不得超過 500 個字元
+pOUtIH	供您自己系統使用的識別碼。
+pQPTuM	外部兩步驟驗證
+pcKKGF	您尚未建立任何 API 權杖，建立後會顯示在這裡。
+pfqbGj	V2 編輯器的文件包會在 <0>EmbedUpdateEnvelope</0> 中開啟。
+phcuR1	我們目前無法將您加入 <0>{organisationName}</0>。請稍後再試，或聯絡組織管理員。
+plryib	名稱（Z-A）
+prIn20	此直接連結範本無法使用，因為有一位或多位簽署人尚未指派簽名欄位。
+q+Ah7F	使用 SSO 繼續
+q2v4sG	已登入
+q3il6U	字型大小
+qDQ1Zp	此文件的寄件者將寄給您一組 6 位數驗證碼
+qGxNQj	請在彈出視窗中使用您的簽署供應商授權您的簽名
+qKmFo1	登入未完成，請再試一次。
+qULvu1	選擇樣式
+qZmZaq	警告：此文件由新帳號（{senderEmail}）寄出
+qaLXpm	您新增了一項內容
+qcjO33	組織已建立或重新命名
+qkqZM5	您可以在這裡設定組織的到期時間與簽署提醒偏好設定。團隊預設會繼承這些設定。
+qo62cq	具名寄件者，可依團隊、範本或文件設定預設值
+qoJ6aW	豁免組織
+qrXszS	移除群組
+qyQhDC	此數字可能有不只一種解讀方式，請不要使用千位分隔符號。
+qygJ2j	測試請求失敗
+r06SrT	文件狀態分布
+r25I8d	「{0}」已建立。
+r5LmoB	從範本建立的文件
+r9M9SZ	您更新了一項內容
+rInslD	此連結已無法使用，請聯絡寄件者。
+rN5M9b	此檔案不是有效的 PDF，或受密碼保護。
+rOmJFD	<0>EmbedUpdateDocumentV1</0> 與 <1>EmbedUpdateTemplateV1</1> 需使用數字 ID。
+rdOLwD	大於或等於
+rjuFFw	線條
+rux382	規則：{ruleName}
+s8l0qh	驗證團隊電子郵件
+sCTlv5	未儲存的變更
+sKgpEM	僅接受 .jpg、.png 與 .webp 檔案
+sPqmlz	監控模式：符合時會記錄，但不會執行這些動作。
+sR6lTH	移除條件
+sX2yOs	搜尋團隊
+sYl0QB	此規則所防範的事項
+sZYuFS	規則已停用
+scLcb5	文字對齊
+sndgwL	尚無規則
+spYzxs	規則動作
+sqU/Dc	「{ruleName}」已移除。
+su1uDm	請輸入驗證器應用程式中的驗證碼以繼續。
+sxkWRg	進階
+syyeb9	第一個
+tChhzn	中止此事件：名稱變更不會儲存，文件或電子郵件也不會寄出。
+tKCBU0	最後使用
+tKF58A	規則事件
+tRIZLZ	在任何使用者更新個人檔案名稱時執行。
+tSR/oe	選擇結束日期
+tZC/Gn	顯示 {visibleCount} / {totalCount} 位成員
+tcLCXk	必須從 Documenso 內嵌畫面開啟此視窗。
+tgPwON	運算子
+tst44n	事件
+tvWPtp	停用使用者並不會中止觸發規則的事件。建議同時封鎖該事件。
+u2fAme	請輸入數字
+u3OXHN	發生錯誤，請關閉此視窗後再試一次。
+uAh6Ut	您已被管理員從文件「{documentName}」中移除。
+uQdOA0	Esc
+uSqfj3	V1 編輯器的文件與範本會在 <0>EmbedUpdateDocumentV1</0> 或 <1>EmbedUpdateTemplateV1</1> 中開啟。
+uZMF/b	無法開啟編輯器。
+uezmif	密鑰已複製到剪貼簿
+ufhQRA	有內容已被移除
+ugdzM6	已寄出文件的完成比例
+uwPQVD	條件群組巢狀層數過深
+uxEBoz	封鎖事件
+uyBOFM	在文件寄送給收件者之前執行。
+v1kQyJ	Webhooks
+v3ODt9	收件者無法使用此直接連結範本，因為下列簽署人缺少簽名欄位
+v4fiSg	請檢查您的電子郵件
+v5M5RZ	{name} 的使用概況 · {rangeLabel}
+v5fTBm	<0>經理以上</0> - 僅您與團隊經理及管理員可見。
+vCHnrt	若在設定文件時提供了自訂訊息，它會取代預設內文，但標題仍會依此設定顯示。
+vCIXLV	無法載入此資料。
+vCZPQF	若您認為這是誤會，請直接聯絡寄件者。
+vGz9EK	執行這些動作
+vRkRf4	此內嵌功能不支援合格電子簽章。
+vSoG+j	預設文件可見度
+vczf1Y	填滿不透明度
+veKwq9	正在連線至內嵌畫面...
+vfZs9j	一位管理員
+vfzxmF	編輯規則
+vhaAt8	群組中的上一個欄位
+vhbryf	顯示 {visibleCount} / {totalCount} 條規則
+viCmSB	自訂方案
+vnS6Rf	SSO
+vpjA+R	還沒輪到您簽署
+vqT73Z	簽署密鑰維持不變。
+vt+o+0	團隊已建立或重新命名
+vz7OxS	線條色彩
+w69moh	介於
+w9/urX	簽署密鑰
+wBl3rc	已封鎖建立團隊
+wDPfhI	您可以在這裡設定團隊的證書與稽核日誌偏好設定。
+wMhXPO	請至少新增一個動作
+wO1CAS	變更觸發條件會重設下方的條件與動作。
+wSgFcP	使用 API 權杖向 Documenso API 進行驗證。
+wVwYKt	接近上限
+wmsr0S	請輸入大於 0 的最大請求數
+wrok4H	填滿色彩
+x4xR5x	小於
+xCJdfg	清除
+xGi1Si	您未能通過此文件的外部兩步驟驗證權杖驗證
+xRGMBV	此直接連結範本無法使用，因為有一個或多個圖片內容尚未附上圖片。請聯絡寄件者更新範本。
+xYjNp4	您的新 API 權杖
+xgCMuj	使用者註冊
+xlJvRI	形狀設定
+xowcRf	服務條款
+xsXCll	單一登入
+xxPhAL	目前無法更新您的證書偏好設定，請稍後再試
+y2HVM0	已被拒絕的文件會顯示在這裡
+y5p3OC	值1, 值2, 值3
+y7+K1g	your-domain.com another-domain.com
+y8VqDu	輸入自訂文件名稱
+yLs0D4	控制哪些團隊成員可以檢視並存取此文件。文件擁有者與被指派的收件者永遠都有權限。
+yMlcif	建立規則
+yPRzl2	符合次數（7 天）
+yQudnN	重設文件偏好設定
+yTqBFj	請嘗試不同的搜尋，或切換分類。
+yYa3q+	成員活動
+yYxtG8	大於
+ygCKqB	停止
+yjKQdH	品牌網站與品牌詳細資料
+zAA9mH	依<0>最舊優先</0>排序
+zGk9u7	<0>{recipientLabel}</0> 及其欄位將從此文件中移除，系統會以電子郵件通知他們與文件擁有者。
+zKivET	點線
+zQRK7n	此文件已無法簽署，因為寄件帳號已被停用，可能是因為濫發或濫用。
+zWAqNX	刪除 {teamName}
+zWuxCb	此使用者沒有標籤。
+zfcddH	PNG、JPEG 或 WebP，大小上限 {APP_CONTENT_IMAGE_UPLOAD_SIZE_LIMIT} MB
+ztoybH	使用 Microsoft 繼續
+zz/Wd/	模式

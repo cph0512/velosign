@@ -1,0 +1,8 @@
+VeloSign
+本專案修改自 Documenso v2.23.1（https://github.com/documenso/documenso）。
+Copyright (c) 2023 Documenso, Inc 及 Documenso 貢獻者。
+VeloSign 的修改（2026-12-22、2026-12-23）同樣以 GNU AGPL v3 授權釋出，全文見 LICENSE。
+
+overlay/ 與 data/ 內含或衍生自上游的建置結果與翻譯文字，著作權仍屬原作者。
+上游 packages/ee 目錄採 Documenso 商業授權（不是 AGPL）。本專案不收錄含有該目錄伺服器端程式碼的檔案。
+「Documenso」是其權利人的名稱。本專案不是 Documenso 官方產品，也未經其背書。

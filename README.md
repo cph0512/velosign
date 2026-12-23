@@ -20,6 +20,8 @@ VeloSign 是修改過的 [Documenso](https://github.com/documenso/documenso) **v
 | 2026-12-22 | PDF 完成證書與稽核紀錄的字型加上中文字型 |
 | 2026-12-22 | 頁首標誌、內建 PNG、頁面標題改為 VeloSign |
 | 2026-12-23 | 登入等公開頁與簽署頁加上「原始碼（AGPLv3）」連結（zhtw9，建置參數開啟） |
+| 2026-12-23 | 連結預覽標頭與圖片、分享頁、webmanifest 改為 VeloSign；簽署完成頁移除分享按鈕（zhtw9） |
+| 2026-12-23 | 郵件圖片替代文字與郵件文字改為 VeloSign，移除頁尾「由 Documenso 傳送」與上游公司地址（zhtw9） |
 
 ## 從官方版本重建
 
@@ -30,12 +32,12 @@ VeloSign 是修改過的 [Documenso](https://github.com/documenso/documenso) **v
 docker build -t velosign:2.23.1-zhtw8 .
 scripts/verify.sh velosign:2.23.1-zhtw8      # 比對 76 個檔案的 SHA-256
 
-# zhtw9（加原始碼連結）
+# zhtw9（原始碼連結與白牌修正）
 docker build --build-arg SOURCE_URL=https://github.com/cph0512/velosign -t velosign:2.23.1-zhtw9 .
 ```
 
-2026-12-23 在 linux/arm64 驗證：zhtw8 76 個檔案全部相符；zhtw9 只有伺服器主打包檔與 zhtw8 清單不同（加了連結）。
-linux/amd64 上的重建尚未驗證（PNG 由建置時的字型算繪，位元可能不同）。
+2026-12-23 在 linux/arm64 驗證：zhtw8 76 個檔案全部相符；zhtw9 的內容修改之外，有 66 個前端檔換成新檔名（避開瀏覽器與 CDN 的長期快取），引用同步更新；完整差異清單在 `docs/zhtw9-files.txt`。
+linux/amd64 已驗證 76/76（由 Coder R 在 m4pro 模擬建置驗證，不是實體 x86 主機）。
 
 建置結果是在官方映像上修改編譯後的 JavaScript。便於修改的原始形式是「上游 v2.23.1 原始碼」加上本專案的 `scripts/` 與 `data/`。
 
@@ -47,7 +49,8 @@ linux/amd64 上的重建尚未驗證（PNG 由建置時的字型算繪，位元�
 | `scripts/convert_zh.py`、`data/supp.tsv` | 繁體中文轉換與補譯 |
 | `scripts/patch_pre.sh` | 翻譯、日期語系、語言名稱、PDF 字型 |
 | `scripts/replace-zhtw8.mjs` | 標誌與頁面標題 |
-| `scripts/add-source-link.mjs` | 原始碼連結 |
+| `scripts/add-source-link.mjs` | 原始碼連結、換新檔名 |
+| `scripts/brand-public.mjs` | 連結預覽、分享、簽署完成頁與郵件的品牌文字 |
 | `overlay/` | 線上版本覆蓋到官方映像的檔案（75 個） |
 | `SHA256SUMS.zhtw8` | 線上版本 76 個檔案的雜湊 |
 | `brand/` | 品牌圖與換圖步驟 |

@@ -18,8 +18,10 @@ COPY --from=patched --chown=nodejs:nodejs /build/ /app/apps/remix/build/
 ENV EXPECT_OPQMLJ_FILES=57
 COPY scripts/replace-zhtw8.mjs /opt/velosign-zhtw8/replace-zhtw8.mjs
 RUN node /opt/velosign-zhtw8/replace-zhtw8.mjs
-# 原始碼連結（zhtw9）。不帶 SOURCE_URL 時不做任何事，建出來就是線上的 zhtw8。
+# 原始碼連結與白牌修正（zhtw9）。不帶 SOURCE_URL 時不做任何事，建出來就是線上的 zhtw8。
 ARG SOURCE_URL=""
-COPY scripts/add-source-link.mjs /opt/velosign-zhtw9/add-source-link.mjs
+COPY scripts/add-source-link.mjs scripts/brand-public.mjs /opt/velosign-zhtw9/
+COPY brand/velosign-og.jpg brand/velosign-share-frame.png /opt/velosign-zhtw9/assets/
+COPY brand/icons/ /opt/velosign-zhtw9/assets/icons/
 RUN node /opt/velosign-zhtw9/add-source-link.mjs
 USER nodejs
